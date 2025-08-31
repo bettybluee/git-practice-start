@@ -1,0 +1,16 @@
+   96  git branch correct-branch\ngit checkout correct-branch
+   97  git cherry-pick new-feature
+   98  git checkout correct-branch
+   99  git cherry-pick main
+  100  git diff --staged
+  101  git log
+  102  git revert <commit-hash>
+  103  git log\ngit checkout <commit-hash> -- path/to/file\ngit add path/to/file\ngit commit -m "revert single file"
+  104  git cherry-pick --abort
+  105  git checkout main\ngit revert 9cdfa47
+  106  git revert <commit-hash>
+  107  git checkout <commit-hash> -- mydoc.md\ngit add mydoc.md\ngit commit -m "revert mydoc.md only"
+  108  git checkout 9cdfa47 -- mydoc.md\ngit add mydoc.md\ngit commit -m "restore mydoc.md from 9cdfa47"
+  109  git checkout <commit-hash> -- mydoc.md\ngit add mydoc.md\ngit commit -m "revert mydoc.md only"
+  110  git checkout 9cdfa47943f06c9103d132e101555e54e5257ad2 -- mydoc.md\ngit add mydoc.md\ngit commit -m "revert mydoc.md only\n
+  111  git add mydoc.md\ngit commit -m "revert mydoc.md only"
